@@ -1,0 +1,151 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter" Arial, sans-serif;
+  background-color: #A29C9B;
+  color: #511C29;
+  line-height: 1.8;
+}
+
+/* 1. Horizontal Narvbar */
+.navbar {
+display: flex;
+justify-content: space-between;
+align-items: centers;
+gap: 1rem;
+padding: 1rem l.5rem;
+background-color: #A62639;
+border-bottom: 2px solid #56494E;
+}
+
+.brand {
+  color: #3423A6;
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 1.05rem;
+}
+
+.navbar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: #2E1760;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: #7180B9;
+}
+
+/* Centered hero */
+.hero {
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 60vh;
+padding: 2rem 1.25rem;
+text-align: center;
+background: linear-gradient(160deg, #0b2a6b 0%, #0f172a 0%, #134e4a 100%);
+}
+
+.hero h1 {
+  margin: 0 0 0.4rem;
+  font-size: 2.25rem;
+}
+
+.hero p {
+  margin: 0;
+  color: #DFF3E4
+}
+
+/* Page & Practice Boxes */
+.page {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3.5rem;
+}
+
+.panel {
+  background-color: #AD7A99;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.hint {
+  color: #B2CEDE;
+  margin-top: 0;
+}
+
+.practice-row {
+  display: flex;
+  flex-direction: row; /* swap to column to test axis change */
+  justify-content: space-between; /* try: flex-start | center | space-between */
+  align-items: center; /* try: stretch | center */
+  gap: 16px;
+  min-height: 110px;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: #8CDFD6
+}
+
+.practice-row--column {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.box {
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 700;
+  color: #6DC0D5;
+}
+
+.box-1 { background-color: #447604; }   
+.box-2 { background-color: #6CC551; }  
+.box-3 {background-color: #9FFCDF;}
+.box-4 {background-color: #52AD9C;}
+
+/* 4. Three Service Card */
+.Services {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.service-card {
+  flex: 1 1 0px;
+  background-color: #FFF1D0;
+  border: 1px solid #086788;
+  border-left: 4px solid #07A0C3;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.service-card h3 {
+  margin: 0 0 0.5rem;
+  color: #4B1D3F
+}
+
+.service-card p {
+  margin: 0;
+  color: #72195A
+}
+
+a {
+  color: #71A9F7
+}
